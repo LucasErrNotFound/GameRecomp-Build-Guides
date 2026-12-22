@@ -20,7 +20,7 @@ The game's **data** (levels, textures, audio, videos) is not part of the recompi
 
 | Game | Platform | Guide | Upstream project |
 |---|---|---|---|
-| Call of Duty 3 | Xbox 360 | [Windows build guide](./CoD3Recomp/BUILD-GUIDE.md) | [hovg-N8/CoD3Recomp](https://github.com/hovg-N8/CoD3Recomp), also used with [Whitetigercub/COD3RECOMP-ENHANCED](https://github.com/Whitetigercub/COD3RECOMP-ENHANCED) (both based on [FrankHUN88453/CoD3Recomp](https://github.com/FrankHUN88453/CoD3Recomp)) |
+| Call of Duty 3 | Xbox 360 | [Windows build guide](./Call_of_Duty-3_Recomp/COD3-BUILD-GUIDE.md) | [hovg-N8/CoD3Recomp](https://github.com/hovg-N8/CoD3Recomp), also used with [Whitetigercub/COD3RECOMP-ENHANCED](https://github.com/Whitetigercub/COD3RECOMP-ENHANCED) (both based on [FrankHUN88453/CoD3Recomp](https://github.com/FrankHUN88453/CoD3Recomp)) |
 
 More will be added over time.
 
