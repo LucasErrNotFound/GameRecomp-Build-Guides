@@ -52,9 +52,9 @@ The exact tool list for each game is in its guide.
 
 ```
 .
-├── README.md                  this file
-└── CoD3Recomp/
-    └── BUILD-GUIDE.md         Call of Duty 3 (Xbox 360) build guide
+├── README.md                       this file
+└── Call_of_Duty-3_Recomp/
+    └── COD3-BUILD-GUIDE.md         Call of Duty 3 (Xbox 360) build guide
 ```
 
 Each game gets its own folder.
